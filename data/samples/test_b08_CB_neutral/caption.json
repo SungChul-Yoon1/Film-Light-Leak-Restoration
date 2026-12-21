@@ -1,0 +1,6 @@
+{
+ "caption": "A glass table with two dark beverages, a brick wall, a distant antenna, and a mountainous landscape under bright sunlight.",
+ "instruction": "Describe the visible scene in this photograph.\nIgnore light leaks, overexposure, discoloration, film damage and scanning artifacts.\nFocus on visible objects, vegetation, architecture, spatial layout, perspective and background.\nDo not invent objects hidden by damaged regions.\nReturn a single concise English caption containing fewer than 40 words.",
+ "caption_raw": "A glass table with two dark beverages, a brick wall, a distant antenna, and a mountainous landscape under bright sunlight.",
+ "removed": []
+}
