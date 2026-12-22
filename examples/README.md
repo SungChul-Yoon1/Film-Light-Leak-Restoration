@@ -1,1 +1,1 @@
-W18 is a user-owned film scan. restored.png and generation_map.png were generated using this public pipeline, the README scene prompt, seed 20261223 and C5. White masks designate the processing range and generation core. Generated content has no clean ground truth.
+W18은 연구자 소유의 필름 스캔 이미지입니다. `restored.png`와 `generation_map.png`는 공개 파이프라인에서 메인 README의 장면 프롬프트, 시드 20261223 및 C5 조건으로 생성했습니다. 흰색 마스크는 처리 범위와 생성 코어를 지정합니다. 생성된 내용에는 훼손되지 않은 정답 이미지가 없습니다.
