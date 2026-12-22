@@ -1,7 +1,7 @@
-# Research data
+# 연구 데이터
 
-CSV files preserve the published channel information analysis, frequency comparisons, independent restoration and generation scores, and anonymized human ratings. Red-shift observation tables are retained as supplementary results.
+CSV 파일에는 공개된 채널별 정보 분석, 주파수 비교, 독립 복원 및 생성 평가 점수, 익명화된 사람 평가 결과를 보존했습니다. 적색 편향 관측표는 보조 실험 결과로 포함했습니다.
 
-samples/test_b05_B_neutral contains a held-out white-restoration example, original spatial masks and archived raw LaMa/DCP predictions. samples/test_b08_CB_neutral contains a held-out generation example and fixed-caption/F/C0/C5 outputs. Source photographs belong to the researcher.
+`samples/test_b05_B_neutral`에는 독립 테스트의 백색 빛샘 복원 예시, 원래 공간 마스크, 저장된 LaMa/DCP 원본 예측을 포함했습니다. `samples/test_b08_CB_neutral`에는 독립 테스트 생성 예시와 고정 캡션/F/C0/C5 결과를 포함했습니다. 원본 사진은 연구자 소유입니다.
 
-The small sample pack supports representative CPU replay. Full score tables support all-source result aggregation. Reconstructing all 132 historical inputs requires the private source and mask collection. Collected web photographs are omitted. sample_checksums.json records held-out input artifacts.
+소규모 샘플은 대표 사례를 CPU에서 재현할 수 있도록 구성했습니다. 전체 점수표로 모든 원본 사진의 결과를 집계할 수 있습니다. 기존 입력 132개를 모두 재구성하려면 비공개 원본 사진 및 마스크가 필요합니다. 웹에서 수집한 사진은 제외했습니다. `sample_checksums.json`에는 독립 테스트 입력 자료의 체크섬을 기록했습니다.
